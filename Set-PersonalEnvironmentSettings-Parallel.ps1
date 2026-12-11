@@ -12,7 +12,7 @@ No self-elevation or other role changes are performed.
 [CmdletBinding()]
 param(
                     #Personal Environment Group ID
- [string]$GroupId = '4e2d0435-7883-40de-8ed1-ea766dbffc19',
+ [string]$GroupId = 'ENV GROUP ID',
  [switch]$Apply,
  [ValidateRange(1,5)][int]$ThrottleLimit = 3,
  [ValidateRange(1,100)][int]$MaxEnvironments = 100,
